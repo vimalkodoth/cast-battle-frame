@@ -1,0 +1,50 @@
+{
+  "name": "cast-battle-frame",
+  "version": "1.0.0",
+  "description": "Farcaster Frame for Cast Battles with $BATTLE token rewards",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "deploy:token": "hardhat run scripts/deploy.js --network base",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network baseSepolia",
+    "verify": "hardhat verify --network base",
+    "test": "hardhat test",
+    "setup:env": "node scripts/setup-env.js",
+    "test:agents": "node scripts/test-agentic-system.js",
+    "setup:gemini": "node scripts/setup-gemini-env.js"
+  },
+  "keywords": [
+    "farcaster",
+    "frame",
+    "battle",
+    "token",
+    "base",
+    "news",
+    "trending"
+  ],
+  "author": "Cast Battle Team",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.14",
+    "ai": "^5.0.47",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "ethers": "^6.8.0",
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "zod": "^4.1.9"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "hardhat": "^2.19.0",
+    "typescript": "^5.0.0"
+  }
+}
